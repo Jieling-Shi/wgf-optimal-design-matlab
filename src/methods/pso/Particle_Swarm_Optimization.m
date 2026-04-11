@@ -1,3 +1,13 @@
+% Particle_Swarm_Optimization.m
+% Adapted from Pramit Biswas (2014), MATLAB Central File Exchange #43541
+% (Particle Swarm Optimization), with the auxiliary function MinMaxCheck.m
+% (File Exchange #43251) inlined as local_clamp_array.
+% https://www.mathworks.com/matlabcentral/fileexchange/43541-particle-swarm-optimization-pso
+% Modifications by J. Shi: refactored to a struct-based interface,
+% renamed Food_availability to objective_handle, inlined MinMaxCheck.m,
+% and added trajectory recording.
+
+
 function [optimised_parameters, history] = Particle_Swarm_Optimization(config)
 % PARTICLE_SWARM_OPTIMIZATION Run PSO and record current and best objective curves.
 
